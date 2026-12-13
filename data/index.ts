@@ -70,6 +70,45 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "MemoZip",
+    des: "An AI study companion. Upload a course PDF and MemoZip turns it into study material: quizzes that adapt to what you got wrong, summaries, and a chat that answers from your own course and shows the pages it used. It tracks which topics you have mastered and which still need review.",
+    img: "/MemoZip.png",
+    iconLists: ["/py.svg"],
+    link: "https://github.com/ibtihel11/MemoZip",
+  },
+  {
+    id: 2,
+    title: "DevSecOps",
+    des: "A DevSecOps CI/CD pipeline that scans a FastAPI app at every stage, from code to dependencies, Docker image and live deployment, using Semgrep, Trivy and OWASP ZAP with GitHub Actions on Azure Container Apps.",
+    img: "/DevSecOps.png",
+    iconLists: ["/docker.svg", "/github.svg"],
+    link: "https://github.com/ibtihel11/DevSecOps",
+  },
+  {
+    id: 3,
+    title: "Personal HTTP Navigator",
+    des: "A desktop web browser that shows every HTTP request and response live: methods, status codes, full headers, bodies and timing. Built with Python and PyQt6 as a hands-on companion to my HTTP course.",
+    img: "/Navigator.png",
+    iconLists: ["/py.svg", "/qt.svg"],
+    link: "https://github.com/ibtihel11/Navigator",
+  },
+  {
+    id: 4,
+    title: "OliveConnect",
+    des: "An olive-harvest management platform for a cooperative in the Sfax region: orchards and collections, field alerts, resources and a live map, built as a 4-person team project with a Spring Boot REST API and MongoDB.",
+    img: "/OliveConnect.png",
+    iconLists: [
+      "/spring.svg",
+      "/mongodb.svg",
+      "/re.svg",
+      "/nginx.svg",
+      "/docker.svg",
+      "/azure.svg",
+    ],
+    link: "https://github.com/ibtihel11/OliveConnect",
+  },
+  {
+    id: 5,
     title: "GitPeek",
     des: "A full-stack data analytics platform that analyzes real GitHub Archive events to surface technology trends, developer behavior, and ecosystem insights.",
     img: "/GitPeek.png",
@@ -83,7 +122,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/GitPeek",
   },
   {
-    id: 2,
+    id: 6,
     title: "PawSight",
     des: "A deep learning application designed to classify images of cats and dogs with high accuracy and speed using a personal trained model.",
     img: "/PawSight.png",
@@ -91,7 +130,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/PawSight",
   },
   {
-    id: 3,
+    id: 7,
     title: "StudyTracker",
     des: "A student productivity app to organize assignments, exams, and study time — with a built-in AI chatbot assistant.",
     img: "/StudyTracker.png",
@@ -105,7 +144,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/StudyTracker",
   },
   {
-    id: 4,
+    id: 8,
     title: "EcoCollect",
     des: "Fully architected eco-data platform using Next.js and XML for data transformation and storage, with complete system diagrams.",
     img: "/EcoCollect.png",
@@ -113,7 +152,7 @@ export const projects = [
     link: "https://github.com/waste-collector/EcoCollect",
   },
   {
-    id: 5,
+    id: 9,
     title: "JS Games & Challenges",
     des: "A collection of fun JavaScript projects and games built for FreeCodeCamp's JS certification — great for seeing JS in action.",
     img: "/DevKit.png",
@@ -121,7 +160,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/JSDevKit",
   },
   {
-    id: 6,
+    id: 10,
     title: "CompanyDB Manager",
     des: "A web-based database management system for an electronics retail company, built with PHP and a full relational DB backend.",
     img: "/CompanyDBManager.png",
@@ -136,7 +175,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/CompanyDBManager",
   },
   {
-    id: 7,
+    id: 11,
     title: "Build Your PC",
     des: "An interactive 3D game built in Unity and Blender with C#, teaching players real PC assembly and hardware engineering concepts.",
     img: "/BYP.png",
@@ -144,7 +183,7 @@ export const projects = [
     link: "https://github.com/3d-project-pc",
   },
   {
-    id: 8,
+    id: 12,
     title: "Ecommerce Platform",
     des: "A fully functional .NET ecommerce site with separate client, admin, and manager roles and complete authentication logic.",
     img: "/DotnetWebsite.jpg",
@@ -152,7 +191,7 @@ export const projects = [
     link: "https://github.com/ibtihel11/DotnetWebsite",
   },
   {
-    id: 9,
+    id: 13,
     title: "First Portfolio",
     des: "My original portfolio built from scratch with pure HTML, CSS, and JS. A snapshot of where my journey started. This was developed for a responsive web design course.",
     img: "/Portfolio.png",

@@ -130,6 +130,33 @@ export const BentoGridItem = ({
           {/* Tech stack list div */}
           {id === 1 && (
             <div className="mt-6 flex flex-col gap-6 z-10">
+              {/* AI first */}
+              <div>
+                <p className="text-sm text-gray-400 mb-4 text-left">
+                  AI / Data
+                </p>
+                <div className="flex gap-4 flex-wrap">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                    alt="Python"
+                    className="w-16 h-16"
+                  />
+                  <i className="devicon-pytorch-plain colored text-6xl"></i>
+                  <i className="devicon-scikitlearn-plain colored text-6xl"></i>
+                  <i className="devicon-apachespark-plain-wordmark colored text-6xl"></i>
+                </div>
+              </div>
+
+              <div>
+                <p className="text-sm text-gray-400 mb-4 text-left">Backend</p>
+                <div className="flex gap-4 flex-wrap">
+                  <i className="devicon-spring-plain colored text-6xl"></i>
+                  <i className="devicon-nodejs-plain colored text-6xl"></i>
+                  <i className="devicon-dotnetcore-plain colored text-6xl"></i>
+                  <i className="devicon-php-plain colored text-6xl"></i>
+                </div>
+              </div>
+
               <div>
                 <p className="text-sm text-gray-400 mb-4 text-left">Frontend</p>
                 <div className="flex gap-4 flex-wrap">
@@ -137,17 +164,6 @@ export const BentoGridItem = ({
                   <i className="devicon-css3-plain colored text-6xl"></i>
                   <i className="devicon-javascript-plain colored text-6xl"></i>
                   <i className="devicon-react-plain colored text-6xl"></i>
-                  <i className="devicon-tailwindcss-plain colored text-6xl"></i>
-                </div>
-              </div>
-
-              <div>
-                <p className="text-sm text-gray-400 mb-4 text-left">Backend</p>
-                <div className="flex gap-4 flex-wrap">
-                  <i className="devicon-java-plain colored text-6xl"></i>
-                  <i className="devicon-nodejs-plain colored text-6xl"></i>
-                  <i className="devicon-dotnetcore-plain colored text-6xl"></i>
-                  <i className="devicon-php-plain colored text-6xl"></i>
                 </div>
               </div>
 
@@ -156,7 +172,7 @@ export const BentoGridItem = ({
                   Databases
                 </p>
                 <div className="flex gap-4 flex-wrap">
-                  <i className="devicon-microsoftsqlserver-plain colored text-6xl"></i>
+                  <i className="devicon-postgresql-plain colored text-6xl"></i>
                   <i className="devicon-mysql-plain colored text-6xl"></i>
                   <i className="devicon-mongodb-plain colored text-6xl"></i>
                 </div>
@@ -167,11 +183,10 @@ export const BentoGridItem = ({
                 <div className="flex gap-2 flex-wrap">
                   {[
                     "REST APIs",
-                    "MVC",
                     "Data Structures",
                     "Networking",
-                    "OOP",
-                    "XML / JSON",
+                    "Web Security",
+                    "JSON",
                     "UML",
                   ].map((concept) => (
                     <span
@@ -189,29 +204,25 @@ export const BentoGridItem = ({
           {id === 5 && (
             <div className="mt-6 flex flex-col gap-6 z-10">
               <div>
-                <p className="text-sm text-gray-400 mb-4 text-left">
-                  Tools & Editors
-                </p>
+                <p className="text-sm text-gray-400 mb-4 text-left">Tools</p>
                 <div className="flex gap-4 flex-wrap">
                   <i className="devicon-git-plain colored text-6xl"></i>
                   <i className="devicon-github-plain colored text-6xl"></i>
                   <i className="devicon-postman-plain colored text-6xl"></i>
-                  <i className="devicon-vscode-plain colored text-6xl"></i>
-                  <i className="devicon-intellij-plain colored text-6xl"></i>
+                  <i className="devicon-swagger-plain colored text-6xl"></i>
                 </div>
               </div>
+
               <div>
                 <p className="text-sm text-gray-400 mb-4 text-left">
-                  AI / Data
+                  DevOps & Cloud
                 </p>
                 <div className="flex gap-4 flex-wrap">
-                  <img
-                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-                    className="w-16 h-16"
-                  />
-                  <i className="devicon-pytorch-plain colored text-6xl"></i>
-                  <i className="devicon-scikitlearn-plain colored text-6xl"></i>
-                  <i className="devicon-apachespark-plain-wordmark colored text-6xl"></i>
+                  <i className="devicon-docker-plain colored text-6xl"></i>
+                  <i className="devicon-nginx-original colored text-6xl"></i>
+                  {/* no "colored" on AWS: its wordmark is dark and would vanish on this background */}
+                  <i className="devicon-amazonwebservices-plain-wordmark text-6xl"></i>
+                  <i className="devicon-azure-plain colored text-6xl"></i>
                 </div>
               </div>
 
